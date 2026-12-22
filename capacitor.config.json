@@ -1,0 +1,6 @@
+{
+  "appId": "com.garden.fence",
+  "appName": "ล้อมรั้วสวน",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
